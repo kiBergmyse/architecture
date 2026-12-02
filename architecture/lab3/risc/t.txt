@@ -1,0 +1,38 @@
+addi   + константа
+add    +
+sub    -
+mul    *
+mulh   старшая часть *
+div    /
+rem    %
+
+lw     память → регистр
+sw     регистр → память
+lb     байт → регистр
+sb     регистр → байт
+
+and    &
+or     |
+xor    ^
+
+sll    <<
+srl    логический >>
+sra    арифметический >>
+
+beqz   == 0
+bnez   != 0
+beq    ==
+bne    !=
+bgt    > signed
+ble    <= signed
+bgtu   > unsigned
+bleu   <= unsigned
+
+j      переход
+jal    вызов функции
+jr     возврат
+
+lui    загрузка верхней части
+mv     копирование
+slti   сравнение с константой
+halt   стоп

@@ -1,0 +1,39 @@
+Data Movement Instructions
+<value>        -  Push an immediate value onto the data stack
+@p <address>   -  Push the value from a specific address onto the stack.
+@              -  Push in register A 
+@+             -  Push in register A onto the data stack and increment A.
+@b             -  Push in register B onto the data stack.
+!p <address>   -  Store the top into a specific address.
+!              -  Store the top into the address in register A.
+!+             -  Store the top into the address in register A, ++ A.
+!b             -  Store the top into the address in register B.
+a!             -  Store the top into register A.
+b!             -  Store the top into register B.
+a              -  Push the value of register A onto the data stack.
+Arithmetic Instructions-------------------------------------------------
++              -  Add the top two values on the data stack.
++*             -  Perform a multiplication step.
++/             -  Perform one restoring-division micro-step.
+2*             -  Shift the top left.
+2/             -  Shift the top right (Arithmetic shift).
+inv            -  Invert all bits of the top value on the data stack.
+eam            -  Pop value from the data stack and set EAM flag.
+Bitwise Instructions-------------------------------------------------
+and            -  AND on the top two values of the data stack.
+xor            -  XOR on the top two values of the data stack.
+Stack Manipulation Instructions------------------------------------------
+drop           -  Remove the top value from the data stack.
+dup            -  Duplicate the top.
+over           -  Copy the second stack to the top, pushing the data stack.
+Control Flow Instructions-------------------------------------------------
+;              -  Return from a subroutine.
+<label>        -  Call a subroutine at the specified label.
+<label> ;      -  Jump to the specified label.
+next <label>   -  Loop to the specified label, decrementing R.
+if <label>     -  Jump to the specified label if the top is zero.
+-if <label>    -  Jump to the specified label if the top is nonnegative.
+halt           -  Halt the machine.
+Register Manipulation Instructions----------------------------------------
+r>             -  Move the top value of the return stack to the data stack.
+>r             -  Move the top to the return stack.
